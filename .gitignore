@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Data outputs
+data/*_clean.csv
+data/*_desc.csv
